@@ -30,13 +30,13 @@ npm install -g context-mode
 
 DSH 桌面版：插件管理 → 添加插件 → 输入仓库地址 `https://github.com/sadjjk/dsh-context-mode-adapter` → 确认。
 
-![在 DSH 桌面版添加插件](https://webp.sadjjk.cn/dsh-context-mode-adapter/2026-10-09-install.jpg)
+![在 DSH 桌面版添加插件](https://file.sadjjk.cn/dsh-context-mode-adapter/2026-10-09-install.jpg)
 
 ## 设置
 
 插件页 → Context Mode Bridge：显示 context-mode 检测路径与接入状态，可 doctor 验证、按工具启停。
 
-![插件设置卡](https://webp.sadjjk.cn/dsh-context-mode-adapter/2026-10-09-settings.jpg)
+![插件设置卡](https://file.sadjjk.cn/dsh-context-mode-adapter/2026-10-09-settings.jpg)
 
 ## 许可
 
